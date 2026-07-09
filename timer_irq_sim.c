@@ -46,7 +46,7 @@ static void __exit timer_irq_exit(void)
     /*
      * Delete timer safely before removing module.
      */
-    del_timer_sync(&irq_timer);
+    timer_delete_sync(&irq_timer);
 
     pr_info("fake_irq: module unloaded\n");
 }
